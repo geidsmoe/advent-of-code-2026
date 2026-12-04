@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build output (tsconfig outDir, sourcemaps, declarations)
+dist/
+*.tsbuildinfo
+
+# Advent of Code personal puzzle inputs (AoC asks that these not be shared)
+input.txt
+**/input.txt
+
+# Logs
+npm-debug.log*
+*.log
+
+# Environment / secrets (e.g. AoC session cookie)
+.env
+.env.*
+
+# Editor / OS
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
